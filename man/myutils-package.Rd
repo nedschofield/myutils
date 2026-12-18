@@ -4,15 +4,15 @@
 \name{myutils-package}
 \alias{myutils}
 \alias{myutils-package}
-\title{myutils: movement analysis helper functions}
+\title{myutils: movement/spatial helper functions}
 \description{
-Various helper functions to import, export, and coerce movement data into formats required by different packages. Created March 2026, still needs some work.
+Various helper functions to import, export, and coerce movement data into formats required by different packages.Additionally some functions to work with spatial data. Created March 2026, still needs some work.
 }
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/nedschofield/move.help}
-  \item Report bugs at \url{https://github.com/nedschofield/move.help/issues}
+  \item \url{https://github.com/nedschofield/myutils}
+  \item Report bugs at \url{https://github.com/nedschofield/myutils/issues}
 }
 
 }
